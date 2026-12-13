@@ -1,133 +1,91 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6c63ff&height=200&section=header&text=Shivam%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20%2B%20Next.js%20%7C%20AI%2FGenAI%20%7C%20IIIT%20Kottayam&descAlignY=60&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=6c63ff&height=175&section=header&text=Shivam%20Kumar&fontSize=50&fontColor=ffffff&fontAlignY=38" alt="Shivam Kumar" />
+
+### AI Full-Stack Developer · AI & Agentic Engineering
+
+**B.Tech in Computer Science & Engineering · IIIT Kottayam · Class of 2027**
+
+[Getworkfy](https://www.getworkfy.in/) · [Portfolio](https://shivam-portfolio-pi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shivam-kumar-95a70324b) · [Email](mailto:shivamkumaryaadav04@gmail.com)
 
 </div>
 
----
+I build web applications and AI tools. Right now, I’m building **Getworkfy**, working on document Q&A with source citations, and learning how to design agents that use tools and track state across multiple steps.
 
-## 👨‍💻 About Me
+I’m open to **software engineering internships, new graduate roles, and open-source collaboration**.
 
-```ts
-const shivam = {
-  name       : "Shivam Kumar",
-  role       : "Full Stack Developer",
-  university : "IIIT Kottayam — B.Tech CSE, 2023–2027",
-  location   : "India 🇮🇳",
-  email      : "shivamkumaryaadav04@gmail.com",
-  portfolio  : "https://shivam-portfolio-pi.vercel.app/",
-  linkedin   : "https://www.linkedin.com/in/shivam-kumar-95a70324b",
+## 🚀 What I’m building — [Getworkfy](https://www.getworkfy.in/)
 
-  focus      : ["Next.js", "React.js", "Node.js", "MongoDB", "AI / GenAI"],
+Getworkfy is my **early-stage startup** for finding and booking nearby service providers. It’s live and already receiving **real service requests from customers**.
 
-  building   : [
-    "AI Tutor OS — AI-powered EdTech SaaS",
-    "Full-stack and microservice applications",
-    "Open-source projects",
-  ],
+If someone in Kota needs a plumber, a matching job title alone won’t help them find someone close enough to visit. I built the search around both **service type and distance**.
 
-  openTo     : [
-    "Software Engineering Internships",
-    "Full-time Fresher Roles",
-    "Open Source Collaboration",
-  ],
-};
-```
+- **Nearby search** — I use MongoDB geospatial queries to find providers within a search radius and show the closest matches first.
+- **Booking** — Customers can browse worker profiles, choose a provider, and submit a service request.
+- **Dashboards** — Customers can track bookings, workers can manage requests, and admins can oversee activity.
 
----
+`Next.js` `TypeScript` `Node.js` `Express.js` `MongoDB Atlas` `Vercel`
 
-## 🚀 Featured Project
+**[Visit Getworkfy](https://www.getworkfy.in/) · [Explore the frontend](https://github.com/Shivamkumar31/Service12frontend)**
 
-<div align="center">
+## 🌍 Open source · 2 merged pull requests at PxA-Labs
 
-[![AI Tutor OS](https://github-readme-stats.vercel.app/api/pin/?username=Shivamkumar31&repo=AI-TUTOR-OS&theme=tokyonight&border_color=6c63ff)](https://github.com/Shivamkumar31/AI-TUTOR-OS)
+| Project | What I contributed | Merged PR |
+| --- | --- | --- |
+| AutoMaintainer | Updated Git ignore rules to keep local `.env` files out of commits while preserving the shared `.env.example` template. | [#612](https://github.com/PxA-Labs/AutoMaintainer/pull/612) |
+| Interpretable Regulatory Genomics | Wrote a beginner-friendly onboarding guide to help new contributors understand the project and get started. | [#74](https://github.com/PxA-Labs/interpretable-regulatory-genomics/pull/74) |
 
-**[🌐 Live Demo](https://ai-tutor-os.vercel.app/) · 100+ users · Production deployed · Google indexed**
+## 🧠 AI & agentic engineering
 
-> Converts PDFs into personalized AI-guided learning sessions — quiz generation, concept maps,
-> voice explanation & viva-style "Teach Me Back" for JEE / NEET / UPSC / CAT students.
+**Applied in [RAG Document Q&A](https://github.com/Shivamkumar31/rag-qa)**
 
-`Next.js` `Groq API` `MongoDB Atlas` `Web Speech API` `Vercel`
+I split PDFs and text into passages, create embeddings with Sentence Transformers, and index them in FAISS. For each question, I retrieve relevant passages and send them to a language model through Groq. The answer includes citations so readers can check the original text.
 
-</div>
+**Currently exploring**
 
----
+- **Agent workflows** — LangChain, LangGraph, tool calling, state management, and conditional routing.
+- **Retrieval** — Vector databases, semantic search, chunking strategies, and retrieval evaluation.
+- **LLM fundamentals** — Tokenization, context windows, token budgets, prompt design, and structured outputs.
 
-## 🌍 Open Source Contributions
+## 🛠️ Tech stack
 
-### 🔬 PxA-Labs — Interpretable Regulatory Genomics
+| Area | Technologies |
+| --- | --- |
+| Languages | Go (Golang), TypeScript, JavaScript, Python, C++ |
+| Frontend | Next.js, React, Tailwind CSS |
+| Backend | Node.js, Express.js, FastAPI, Flask, REST APIs, JWT, role-based access control |
+| Data & caching | PostgreSQL, MongoDB Atlas, Redis, Supabase, FAISS |
+| AI & ML | RAG, Sentence Transformers, Groq API, scikit-learn, OpenCV, YOLO |
+| Tools & deployment | Git, GitHub, Docker, Postman, Swagger, Vercel, Render, Cloudinary |
 
-Contributed to an open-source research project by improving documentation and contributor onboarding.
+## 📌 More projects
 
-- 📝 **Pull Request:** [#74 — Add beginner-friendly onboarding guide](https://github.com/PxA-Labs/interpretable-regulatory-genomics/pull/74)
-- 💡 **Issue:** [#73 — Add beginner-friendly plain-English explainer + visual](https://github.com/PxA-Labs/interpretable-regulatory-genomics/issues/73)
-- 🤝 **Contribution:** Documentation & contributor experience
-- ✅ **Status:** Pull request merged
-- 📅 **August 2026**
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [RAG Document Q&A](https://github.com/Shivamkumar31/rag-qa) | Answers questions about uploaded documents with citations to the source passages. | Python, FastAPI, FAISS, Groq, Next.js |
+| [TripLedger](https://github.com/Shivamkumar31/triplidger) · [Demo](https://triplidger-frontend.onrender.com/) | Splits group expenses in integer paise so every share adds up to the original amount. | Go, PostgreSQL, Next.js, Docker |
+| [Service Hub](https://github.com/Shivamkumar31/Servicehub) · [Demo](https://servicehub-mu.vercel.app/) | Separates authentication, media uploads, and business logic into services with role-based access. | MERN, Cloudinary |
+| [Chat App](https://github.com/Shivamkumar31/chat-app) · [Demo](https://chat-app-ruddy-nine-52.vercel.app/login) | Supports real-time messaging, online presence, and JWT authentication. | React, Node.js, MongoDB |
+| [Object Detection](https://github.com/Shivamkumar31/object-detector) · [Demo](https://object1.streamlit.app/) | Detects objects in images using YOLO. | FastAPI, OpenCV, YOLO |
+| [Sentiment Analysis](https://github.com/Shivamkumar31/SENTIMATE-ANYLAYSIS) · [Demo](https://appsentimentpy-45ungfppzqtgihqe84vf4f.streamlit.app/) | Compares logistic regression, Naive Bayes, and SVM for text classification. | Python, scikit-learn |
 
-> Contributing to open-source projects and improving developer experience for new contributors.
+## 💼 Experience
 
----
+**AI Full-Stack Developer · [Getworkfy](https://www.getworkfy.in/)**  
+I built and deployed the marketplace, from the location search and booking APIs to the customer and worker dashboards.
 
-## 🛠️ Tech Stack
+**Full Stack Developer Intern** · Knight Minds Pvt. Ltd.
+> Built features on a MERN-stack school management platform — REST APIs, React UI, MongoDB schemas.
 
-<div align="center">
-
-**Languages**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-
-**Database & Cloud**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-
-**AI / GenAI**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq%20API-FF6B00?style=for-the-badge&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-</div>
+**AI/ML Trainee** · Infosys Springboard (Batch 7)
+> Hands-on training in machine learning workflows, Python, and model evaluation.
 
 ---
 
-## 📌 Featured Projects
+## 🎓 Certifications
 
-| Project | Description | Stack | Links |
-|---------|-------------|-------|-------|
-| **AI Tutor OS** | PDF → AI lessons, quiz, concept maps, viva for JEE/NEET/CAT | Next.js, Groq, MongoDB | [GitHub](https://github.com/Shivamkumar31/AI-TUTOR-OS) · [Live](https://ai-tutor-os.vercel.app/) |
-| **Microservice Service Hub** | RBAC platform with Auth, Media & Business microservices | MERN, Cloudinary | [GitHub](https://github.com/Shivamkumar31/Servicehub) · [Live](https://servicehub-mu.vercel.app/) |
-| **Full Stack Chat App** | Real-time chat with JWT auth & user presence | React, Node, MongoDB | [GitHub](https://github.com/Shivamkumar31/chat-app) · [Live](https://chat-app-ruddy-nine-52.vercel.app/login) |
-| **AI Object Detection** | YOLO + FastAPI backend, React dashboard, <200ms latency | YOLO, FastAPI, OpenCV | [GitHub](https://github.com/Shivamkumar31/object-detector) · [Live](https://object1.streamlit.app/) |
-| **Sentiment Analysis** | 89%+ accuracy NLP — LR vs Naive Bayes vs SVM benchmark | Python, scikit-learn | [GitHub](https://github.com/Shivamkumar31/SENTIMATE-ANYLAYSIS) · [Live](https://appsentimentpy-45ungfppzqtgihqe84vf4f.streamlit.app/) |
+- 🏅 **The Complete Web Developer Bootcamp** — Angela Yu (Udemy)
+- 🏅 **Machine Learning Specialization** — Andrew Ng (Coursera)
 
 ---
 
@@ -154,23 +112,6 @@ Contributed to an open-source research project by improving documentation and co
 <img src="https://github-profile-trophy.vercel.app/?username=Shivamkumar31&theme=tokyonight&no-frame=false&margin-w=8&margin-h=8&column=6" alt="GitHub Trophies" />
 
 </div>
-
----
-
-## 💼 Experience
-
-**Full Stack Developer Intern** · Knight Minds Pvt. Ltd.
-> Built features on a MERN-stack school management platform — REST APIs, React UI, MongoDB schemas.
-
-**AI/ML Trainee** · Infosys Springboard (Batch 7)
-> Hands-on training in machine learning workflows, Python, and model evaluation.
-
----
-
-## 🎓 Certifications
-
-- 🏅 **The Complete Web Developer Bootcamp** — Angela Yu (Udemy)
-- 🏅 **Machine Learning Specialization** — Andrew Ng (Coursera)
 
 ---
 
